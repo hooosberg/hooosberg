@@ -1,6 +1,6 @@
 # Hooosberg (`hooosberg`)
 
-**Independent AI Agent Systems & Apple Platform Developer**
+**Independent AI Agent Systems & Apple Platform Engineer**
 
 [![Website](https://img.shields.io/badge/Web-hooosberg.com-111827?style=flat-square)](https://hooosberg.com/)
 [![Technical Report](https://img.shields.io/badge/Technical%20Report-SOP.md%20%C3%97%20Tedcub%20v3.1-0f766e?style=flat-square)](https://hooosberg.com/sop/report/)
@@ -9,7 +9,7 @@
 [![YouTube](https://img.shields.io/badge/YouTube-%40HooosbergAI-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@HooosbergAI)
 [![X](https://img.shields.io/badge/X-%40hooosberg-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/hooosberg)
 
-I design and ship local-first AI agent runtimes, deterministic context harnesses, and native Apple platform software (**920+ GitHub Stars** · **11 live Apple App Store apps**).
+I design and ship open-source AI agent runtimes, deterministic context harnesses, and native Apple platform software (**930+ GitHub Stars** across open-source projects · **11 live Apple App Store & notarized macOS apps** at [hooosberg.com](https://hooosberg.com/)).
 
 ---
 
@@ -29,16 +29,18 @@ Co-designing **[`SOP.md`](https://github.com/hooosberg/SOP.md)** (procedural mem
 
 ---
 
-## Core Systems & Shipped Products
+## Featured Open-Source Projects
 
-| Project | Role & Architecture | Traction / Artifacts |
+*Every repository listed below is open-source with full inspectable source code on GitHub.*
+
+| Project | Architecture & Stack | Traction / Artifacts |
 |---|---|---|
-| **[Tedcub](https://github.com/hooosberg/tedcub)** | Local-first multi-agent desktop OS & black-box CLI harness unifying `Claude Code`, `Codex`, `OpenCode`, `Antigravity`, and `Ollama` (`TypeScript`, `React`, `Hono`, `SQLite`, `Swift`) | [Web](https://tedcub.hooosberg.com/) · Dual-platform macOS DMG & Windows ZIP · `MIT` |
-| **[SOP.md (`sop-md`)](https://github.com/hooosberg/SOP.md)** | RFC 2119 workflow contract, Draft 2020-12 JSON Schemas, zero-dep Python 3.9+ stdlib kernel, `trails.log` decay router, and 7-tool stdio MCP server | **94★** · [PyPI `sop-md`](https://pypi.org/project/sop-md/) · Official MCP Registry · [Software DOI `24857581`](https://doi.org/10.5281/zenodo.24857581) |
-| **[AgentLimb](https://github.com/hooosberg/AgentLimb)** | Cross-platform Chrome MV3 extension + `127.0.0.1` MCP & HTTP RPC bridge with 17 native tools, silent `upload_file`, and multi-profile isolation | **102★** · **5.0★ CWS (`560+` users)** · [agentlimb.com](https://agentlimb.com/) · `MIT` |
-| **[NeedleVox](https://github.com/hooosberg/NeedleVox-App)** | `~3.2 MB` app / `~3.6 MB` notarized macOS voice input (`~91 ms` latency) porting `SOP.md` 30-day half-life decay memory for external coding agents | [needlevox.hooosberg.com](https://needlevox.hooosberg.com/) · 10 UI / 14 offline speech languages |
-| **[WitNote](https://github.com/hooosberg/WitNote)** | `~23 MB` universal Swift/SwiftUI app (macOS, iOS, iPadOS) preserving plain `.md` folders with on-demand **Apple MLX** offline inference & BYOK APIs | **572★** · [App Store](https://apps.apple.com/us/app/witnote-ai-writer-reader-hub/id6756833873) · Part of **11 live App Store apps** |
-| **[LeanTake](https://github.com/hooosberg/LeanTake-App)** | `4.4 MB` notarized macOS `ScreenCaptureKit` + `CoreMediaIO` zero-edit recorder & virtual camera with Cloudflare D1 + Ed25519 verification | [leantake.hooosberg.com](https://leantake.hooosberg.com/) · 101 automated verification tests |
+| **[Tedcub](https://github.com/hooosberg/tedcub)** | Local-first multi-agent desktop OS & black-box CLI harness unifying `Claude Code`, `Codex`, `OpenCode`, `Antigravity`, and `Ollama` (`TypeScript`, `React`, `Hono`, `SQLite`, `Swift`) | `MIT` · [tedcub.hooosberg.com](https://tedcub.hooosberg.com/) · macOS DMG & Windows ZIP |
+| **[SOP.md (`sop-md`)](https://github.com/hooosberg/SOP.md)** | RFC 2119 workflow contract, Draft 2020-12 JSON Schemas, zero-dep Python 3.9+ stdlib kernel, `trails.log` decay router, and 7-tool `stdio` MCP server | **98★** · `MIT` · [PyPI `sop-md`](https://pypi.org/project/sop-md/) · Official MCP Registry · [DOI `24857581`](https://doi.org/10.5281/zenodo.24857581) |
+| **[AgentLimb](https://github.com/hooosberg/AgentLimb)** | Cross-platform Chrome MV3 extension + `127.0.0.1` MCP & HTTP RPC bridge with 17 native tools, silent `upload_file`, and multi-profile isolation | **103★** · `MIT` · **5.0★ CWS (`560+` users)** · [agentlimb.com](https://agentlimb.com/) |
+| **[WitNote](https://github.com/hooosberg/WitNote)** | Open-source v2.0.1 offline AI Markdown editor codebase (`TypeScript`, `Electron`, `Vite`); active v2.1+ rewritten in native Swift on App Store | **572★** · [App Store (v2.1+ Swift)](https://apps.apple.com/us/app/witnote-ai-writer-reader-hub/id6756833873) |
+| **[DockTouchBar](https://github.com/hooosberg/DockTouchBar)** | Native macOS Touch Bar app switcher & window manager built on `AppKit` / `NSTouchBar` (`Swift`, `Package.swift`) | **43★** · `MIT` · Pure Native Swift |
+| **[antigravity-ios-simulator](https://github.com/hooosberg/antigravity-ios-simulator)** | Headless iOS Simulator MCP plugin: `IOSurface` 60fps MJPEG stream, Indigo HID touch, foldable `iPhone Duo` hinge control, and FIFO `sim-gate` concurrency | `MIT` · `JavaScript` + Native CoreSimulator Sidecars |
 
 ---
 

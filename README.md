@@ -9,7 +9,7 @@
 [![YouTube](https://img.shields.io/badge/YouTube-%40HooosbergAI-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@HooosbergAI)
 [![X](https://img.shields.io/badge/X-%40hooosberg-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/hooosberg)
 
-I design and ship open-source AI agent runtimes, deterministic context harnesses, and native Apple platform software (**930+ GitHub Stars** across open-source projects · **11 live Apple App Store & notarized macOS apps** at [hooosberg.com](https://hooosberg.com/)).
+I design and ship open-source AI agent runtimes, deterministic context harnesses, and native Apple platform software (**11 live Apple App Store & notarized macOS apps** at [hooosberg.com](https://hooosberg.com/)).
 
 ---
 
@@ -33,13 +33,13 @@ Co-designing **[`SOP.md`](https://github.com/hooosberg/SOP.md)** (procedural mem
 
 *Every repository listed below is open-source with full inspectable source code on GitHub.*
 
-| Project | Architecture & Stack | Traction / Artifacts |
+| Project | Architecture & Stack | License & Artifacts |
 |---|---|---|
 | **[Tedcub](https://github.com/hooosberg/tedcub)** | Local-first multi-agent desktop OS & black-box CLI harness unifying `Claude Code`, `Codex`, `OpenCode`, `Antigravity`, and `Ollama` (`TypeScript`, `React`, `Hono`, `SQLite`, `Swift`) | `MIT` · [tedcub.hooosberg.com](https://tedcub.hooosberg.com/) · macOS DMG & Windows ZIP |
-| **[SOP.md (`sop-md`)](https://github.com/hooosberg/SOP.md)** | RFC 2119 workflow contract, Draft 2020-12 JSON Schemas, zero-dep Python 3.9+ stdlib kernel, `trails.log` decay router, and 7-tool `stdio` MCP server | **98★** · `MIT` · [PyPI `sop-md`](https://pypi.org/project/sop-md/) · Official MCP Registry · [DOI `24857581`](https://doi.org/10.5281/zenodo.24857581) |
-| **[AgentLimb](https://github.com/hooosberg/AgentLimb)** | Cross-platform Chrome MV3 extension + `127.0.0.1` MCP & HTTP RPC bridge with 17 native tools, silent `upload_file`, and multi-profile isolation | **103★** · `MIT` · **5.0★ CWS (`560+` users)** · [agentlimb.com](https://agentlimb.com/) |
-| **[WitNote](https://github.com/hooosberg/WitNote)** | Open-source v2.0.1 offline AI Markdown editor codebase (`TypeScript`, `Electron`, `Vite`); active v2.1+ rewritten in native Swift on App Store | **572★** · [App Store (v2.1+ Swift)](https://apps.apple.com/us/app/witnote-ai-writer-reader-hub/id6756833873) |
-| **[DockTouchBar](https://github.com/hooosberg/DockTouchBar)** | Native macOS Touch Bar app switcher & window manager built on `AppKit` / `NSTouchBar` (`Swift`, `Package.swift`) | **43★** · `MIT` · Pure Native Swift |
+| **[SOP.md (`sop-md`)](https://github.com/hooosberg/SOP.md)** | RFC 2119 workflow contract, Draft 2020-12 JSON Schemas, zero-dep Python 3.9+ stdlib kernel, `trails.log` decay router, and 7-tool `stdio` MCP server | `MIT` · [PyPI `sop-md`](https://pypi.org/project/sop-md/) · Official MCP Registry · [DOI `24857581`](https://doi.org/10.5281/zenodo.24857581) |
+| **[AgentLimb](https://github.com/hooosberg/AgentLimb)** | Cross-platform Chrome MV3 extension + `127.0.0.1` MCP & HTTP RPC bridge with 17 native tools, silent `upload_file`, and multi-profile isolation | `MIT` · [Chrome Web Store](https://chromewebstore.google.com/detail/agentlimb/hldldfepjhljhbcneojddjkkodkjglof) · [agentlimb.com](https://agentlimb.com/) |
+| **[WitNote](https://github.com/hooosberg/WitNote)** | Open-source v2.0.1 offline AI Markdown editor codebase (`TypeScript`, `Electron`, `Vite`); active v2.1+ rewritten in native Swift on App Store | [App Store (v2.1+ Swift)](https://apps.apple.com/us/app/witnote-ai-writer-reader-hub/id6756833873) |
+| **[DockTouchBar](https://github.com/hooosberg/DockTouchBar)** | Native macOS Touch Bar app switcher & window manager built on `AppKit` / `NSTouchBar` (`Swift`, `Package.swift`) | `MIT` · Pure Native Swift |
 | **[antigravity-ios-simulator](https://github.com/hooosberg/antigravity-ios-simulator)** | Headless iOS Simulator MCP plugin: `IOSurface` 60fps MJPEG stream, Indigo HID touch, foldable `iPhone Duo` hinge control, and FIFO `sim-gate` concurrency | `MIT` · `JavaScript` + Native CoreSimulator Sidecars |
 
 ---

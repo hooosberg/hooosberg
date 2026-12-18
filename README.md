@@ -3,21 +3,35 @@
 **Independent AI Agent Systems, Embodied Robotics & Apple Platform Engineer**
 
 [![Website](https://img.shields.io/badge/Web-hooosberg.com-111827?style=flat-square)](https://hooosberg.com/)
-[![Technical Report](https://img.shields.io/badge/Technical%20Report-SOP.md%20%C3%97%20Tedcub%20v3.1-0f766e?style=flat-square)](https://hooosberg.com/sop/report/)
-[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25184179.svg)](https://doi.org/10.5281/zenodo.25184179)
 [![Email](https://img.shields.io/badge/Email-zikedece%40proton.me-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:zikedece@proton.me)
 [![YouTube](https://img.shields.io/badge/YouTube-%40HooosbergAI-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@HooosbergAI)
 [![X](https://img.shields.io/badge/X-%40hooosberg-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/hooosberg)
+<br />
+[![Robot Technical Report](https://img.shields.io/badge/Report-Tedcub%20Robot%20v0.8.1-2563eb?style=flat-square)](https://github.com/hooosberg/tedcub-robot/blob/main/docs/TECHNICAL_REPORT.md)
+[![Robot Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25362312.svg)](https://doi.org/10.5281/zenodo.25362312)
+[![SOP Technical Report](https://img.shields.io/badge/Report-SOP.md%20%C3%97%20Tedcub%20v3.1-0f766e?style=flat-square)](https://hooosberg.com/sop/report/)
+[![SOP Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25184179.svg)](https://doi.org/10.5281/zenodo.25184179)
 
 I design and ship open-source AI agent runtimes, deterministic context harnesses, real-physics MuJoCo embodied robotics workbenches, and native Apple platform software (**11 live Apple App Store & notarized macOS apps** at [hooosberg.com](https://hooosberg.com/)).
 
 ---
 
-## Featured Research (Dec 2026)
+## Latest Research & Technical Reports
 
-### [Why Maximizing KV-Cache Hit Rate Is Globally Suboptimal: Bounded Context Economics with Procedural Long-Term Memory](https://hooosberg.com/sop/report/)
+### [Zero-Training Lifelong Procedural Memory, Deterministic Cerebellum, and Anti-Cheating Governance in Real-Physics MuJoCo (`Tedcub Robot v0.8.1`)](https://github.com/hooosberg/tedcub-robot/blob/main/docs/TECHNICAL_REPORT.md)
 
-Co-designing **[`SOP.md`](https://github.com/hooosberg/SOP.md)** (procedural memory & time-decaying routing) with **[`Tedcub`](https://github.com/hooosberg/tedcub)** (bounded context rollover & prefix freezing), evaluated across **3,241 live execution steps** ([CERN Zenodo DOI: `10.5281/zenodo.25184179`](https://doi.org/10.5281/zenodo.25184179) · [Web Edition](https://hooosberg.com/sop/report/) · [EN Paper](https://github.com/hooosberg/SOP.md/blob/main/paper/SOP_Tedcub_Technical_Report_EN.md) · [中文版](https://github.com/hooosberg/SOP.md/blob/main/paper/SOP_Tedcub_Technical_Report_CN.md)):
+Extending **[`SOP.md`](https://github.com/hooosberg/SOP.md)** into a 5-layer isolated **MuJoCo 3.3+** embodied workbench (**[`Tedcub Robot`](https://github.com/hooosberg/tedcub-robot)**) across 4 real-physics morphologies (`so101_arm`, `diff_rover_arm`, `scout_lift_arm`, `bionic_quadruped`) and 4 progressive scenes, guarded by an independent **1mm strict physical verifier** and a **6-rule anti-poisoning gate** (*Dec 2026* · [CERN Zenodo DOI: `10.5281/zenodo.25362312`](https://doi.org/10.5281/zenodo.25362312) · [Technical Report (MD)](https://github.com/hooosberg/tedcub-robot/blob/main/docs/TECHNICAL_REPORT.md) · [PDF Edition](https://github.com/hooosberg/tedcub-robot/blob/main/docs/Tedcub_Robot_Technical_Report_v0.8.1.pdf) · [Product Overview](https://hooosberg.com/en/apps/tedcub-robot/)):
+
+| Benchmark / Evaluation | Baseline | Tedcub Robot (+SOP.md) | Measured Impact |
+|---|---|---|---|
+| **Unknown `home_bedroom` Live A/B (`noisy_home`, 5 Seeds)** | `60.0%` (`3/5`) | **`100.0%` (`5/5`)** | **`+40.0 pp`** strict pass rate; steps `24.8 → 9.6` (**`-61.3%`**); collisions **`-100%`** (`0.0`); cost **`-52.3%`** |
+| **`Tedcub Robot Bench` Track 1 (3-Way Ablation, 10 Tasks)** | `0.0%` bare / `20.0%` harness | **`70.0%` (`7/10`)** | Deterministic ~43s offline micro-benchmark (`0` LLM cost, `0` collisions) |
+| **`Tedcub Robot Bench` Track 2 & 3 (Reflex & Anti-Poisoning)** | Unfiltered writeback | **`100%` (`26/26` cases)** | `8/8` poisoned writes blocked, `4/4` valid passed, `8/8` 4-layer fault attribution |
+| **Native `Gemini Robotics-ER` Stack (Tier-3 Cache)** | Uncached multimodal | **`80.9%`** cache hit | Dynamic `thinking_level` + rolling image-frame pruning, `0.0` collisions |
+
+### [Why Maximizing KV-Cache Hit Rate Is Globally Suboptimal: Bounded Context Economics with Procedural Long-Term Memory (`SOP.md × Tedcub v3.1`)](https://hooosberg.com/sop/report/)
+
+Co-designing **[`SOP.md`](https://github.com/hooosberg/SOP.md)** (procedural memory & time-decaying routing) with **[`Tedcub`](https://github.com/hooosberg/tedcub)** (bounded context rollover & prefix freezing), evaluated across **3,241 live execution steps** (*Dec 2026* · [CERN Zenodo DOI: `10.5281/zenodo.25184179`](https://doi.org/10.5281/zenodo.25184179) · [Web Edition](https://hooosberg.com/sop/report/) · [EN Paper](https://github.com/hooosberg/SOP.md/blob/main/paper/SOP_Tedcub_Technical_Report_EN.md) · [中文版](https://github.com/hooosberg/SOP.md/blob/main/paper/SOP_Tedcub_Technical_Report_CN.md)):
 
 | Metric | Baseline | SOP.md × Tedcub v3.1 | Measured Impact |
 |---|---|---|---|
@@ -26,17 +40,6 @@ Co-designing **[`SOP.md`](https://github.com/hooosberg/SOP.md)** (procedural mem
 | **Mean Step Latency** | `8.30 s` | **`2.77 s`** | **`-67%`** latency reduction |
 | **Cross-Segment Handoff Cost** | LLM Compaction | **`1 – 5 ms`** | Deterministic SQLite/JSONL handoff batons (`0` extra LLM calls) |
 | **False Target Suppression (`trails.log`)** | `86.7%` | **`0.0%`** | Exponential half-life decay + `req:` gates (`<20 μs` evaluation) |
-
-### [Tedcub Robot v0.8.1: Zero-Training Procedural Lifelong Memory in Real-Physics MuJoCo](https://github.com/hooosberg/tedcub-robot/blob/main/docs/TECHNICAL_REPORT.md)
-
-Extending **[`SOP.md`](https://github.com/hooosberg/SOP.md)** into a 5-layer isolated **MuJoCo 3.3+** embodied workbench (**[`Tedcub Robot`](https://github.com/hooosberg/tedcub-robot)**) across 4 real-physics morphologies (`so101_arm`, `diff_rover_arm`, `scout_lift_arm`, `bionic_quadruped`) and 4 progressive scenes, guarded by an independent **1mm strict physical verifier** and a **6-rule anti-poisoning gate** ([CERN Zenodo DOI: `10.5281/zenodo.25362312`](https://doi.org/10.5281/zenodo.25362312) · [PDF Report](https://github.com/hooosberg/tedcub-robot/blob/main/docs/Tedcub_Robot_Technical_Report_v0.8.1.pdf) · [Product Overview](https://hooosberg.com/en/apps/tedcub-robot/)):
-
-| Benchmark / Evaluation | Baseline | Tedcub Robot (+SOP.md) | Measured Impact |
-|---|---|---|---|
-| **Unknown `home_bedroom` Live A/B (`noisy_home`, 5 Seeds)** | `60.0%` (`3/5`) | **`100.0%` (`5/5`)** | **`+40.0 pp`** strict pass rate; steps `24.8 → 9.6` (**`-61.3%`**); collisions **`-100%`** (`0.0`); cost **`-52.3%`** |
-| **`Tedcub Robot Bench` Track 1 (3-Way Ablation, 10 Tasks)** | `0.0%` bare / `20.0%` harness | **`70.0%` (`7/10`)** | Deterministic ~43s offline micro-benchmark (`0` LLM cost, `0` collisions) |
-| **`Tedcub Robot Bench` Track 2 & 3 (Reflex & Anti-Poisoning)** | Unfiltered writeback | **`100%` (`26/26` cases)** | `8/8` poisoned writes blocked, `4/4` valid passed, `8/8` 4-layer fault attribution |
-| **Native `Gemini Robotics-ER` Stack (Tier-3 Cache)** | Uncached multimodal | **`80.9%`** cache hit | Dynamic `thinking_level` + rolling image-frame pruning, `0.0` collisions |
 
 ---
 

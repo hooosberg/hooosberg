@@ -14,7 +14,7 @@
 [![SOP Technical Report](https://img.shields.io/badge/Technical%20Report-SOP.md%20%C3%97%20Tedcub%20v3.1-0f766e?style=flat-square)](https://hooosberg.com/sop/report/)
 [![SOP Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25184179.svg)](https://doi.org/10.5281/zenodo.25184179)
 
-I design and ship open-source AI agent runtimes, deterministic context harnesses, real-physics MuJoCo embodied robotics workbenches, and native Apple platform software (**11 live Apple App Store & notarized macOS apps** at [hooosberg.com](https://hooosberg.com/)).
+I design and ship open-source AI agent runtimes, deterministic context harnesses, specialized local tool-calling models ([`Tedcub-9B`](https://github.com/hooosberg/tedcub-9b)), real-physics MuJoCo embodied robotics workbenches, and native Apple platform software (**11 live Apple App Store & notarized macOS apps** at [hooosberg.com](https://hooosberg.com/)).
 
 ---
 
@@ -47,13 +47,14 @@ Co-designing **[`SOP.md`](https://github.com/hooosberg/SOP.md)** (procedural mem
 
 ## Featured Open-Source Projects
 
-*Every repository listed below is open-source with full inspectable source code on GitHub.*
+*Every repository listed below is public on GitHub with inspectable source code, specifications, or model release artifacts.*
 
 | Project | Architecture & Stack | License & Artifacts |
 |---|---|---|
 | **[Tedcub](https://github.com/hooosberg/tedcub)** | Local-first multi-agent desktop OS & black-box CLI harness unifying `Claude Code`, `Codex`, `OpenCode`, `Antigravity`, and `Ollama` (`TypeScript`, `React`, `Hono`, `SQLite`, `Swift`) | `MIT` · [tedcub.hooosberg.com](https://tedcub.hooosberg.com/) · macOS DMG & Windows ZIP |
 | **[SOP.md (`sop-md`)](https://github.com/hooosberg/SOP.md)** | RFC 2119 workflow contract, Draft 2020-12 JSON Schemas, zero-dep Python 3.9+ stdlib kernel, `trails.log` decay router, and 7-tool `stdio` MCP server | `MIT` · [PyPI `sop-md`](https://pypi.org/project/sop-md/) · Official MCP Registry · [DOI `24857581`](https://doi.org/10.5281/zenodo.24857581) |
 | **[AgentLimb](https://github.com/hooosberg/AgentLimb)** | Cross-platform Chrome MV3 extension + `127.0.0.1` MCP & HTTP RPC bridge with 17 native tools, silent `upload_file`, and multi-profile isolation | `MIT` · [Chrome Web Store](https://chromewebstore.google.com/detail/agentlimb/hldldfepjhljhbcneojddjkkodkjglof) · [agentlimb.com](https://agentlimb.com/) |
+| **[Tedcub-9B](https://github.com/hooosberg/tedcub-9b)** | Domain-specialized 9B local tool-calling model (`Qwen/Qwen3.5-9B`, `bf16` LoRA → `Q4_K_M` GGUF, `5.43 GiB`) tuned for [Tedcub](https://github.com/hooosberg/tedcub), [SOP.md](https://github.com/hooosberg/SOP.md) (`run.yaml`, `trails.log`), and [AgentLimb](https://github.com/hooosberg/AgentLimb) (`num_ctx 16384`, ~5 GB VRAM in `Ollama`) | `Apache-2.0` · [Hugging Face](https://huggingface.co/hooosberg/tedcub-9b) · `Modelfile` · `SHA-256` |
 | **[Tedcub Robot](https://github.com/hooosberg/tedcub-robot)** | Real-physics `MuJoCo 3.3+` embodied agent workbench with 4 morphologies, 1mm strict verifier, 6-rule `SOP.md` anti-poisoning gate, and native `Gemini Robotics-ER` Tier-3 cache stack (`Python`, `MuJoCo`, `TypeScript`, `React`, `Hono`, `SQLite`) | `Apache-2.0` · [Overview](https://hooosberg.com/en/apps/tedcub-robot/) · [DOI `25362312`](https://doi.org/10.5281/zenodo.25362312) · [Release `v0.8.1`](https://github.com/hooosberg/tedcub-robot/releases/tag/v0.8.1) |
 | **[WitNote](https://github.com/hooosberg/WitNote)** | Open-source v2.0.1 offline AI Markdown editor codebase (`TypeScript`, `Electron`, `Vite`); active v2.1+ rewritten in native Swift on App Store | [App Store (v2.1+ Swift)](https://apps.apple.com/us/app/witnote-ai-writer-reader-hub/id6756833873) |
 | **[DockTouchBar](https://github.com/hooosberg/DockTouchBar)** | Native macOS Touch Bar app switcher & window manager built on `AppKit` / `NSTouchBar` (`Swift`, `Package.swift`) | `MIT` · Pure Native Swift |
@@ -63,7 +64,7 @@ Co-designing **[`SOP.md`](https://github.com/hooosberg/SOP.md)** (procedural mem
 
 ## Technical Stack & Contact
 
-- **Agent Systems & Robotics**: Context Engineering, KV-Cache Optimization, Procedural Memory (`SOP.md`), Anti-Poisoning Writeback Gates, Embodied AI & Real-Physics Simulation (`MuJoCo 3.3+`, `Gemini Robotics-ER`), DAG Orchestration, MCP (`stdio` & HTTP RPC), `PreToolUse` Guardrails, Execution Sandboxing
-- **Languages & Runtimes**: `TypeScript`, `Python` (`MuJoCo`, zero-dep stdlib), `Swift` / `SwiftUI` (`AppKit`, `Apple MLX`, `Apple Neural Speech`, `ScreenCaptureKit`, `CoreMediaIO`), `React`, `Node.js`, `Hono`, `SQLite`, `Chrome MV3`
-- **Infra & Distribution**: `Cloudflare Pages / D1`, `Ed25519` offline signing, macOS Code Signing & Notarization, `GitHub Actions`, `Homebrew Tap`, `PyPI`, `Official MCP Registry`
+- **Agent Systems & Robotics**: Context Engineering, KV-Cache Optimization, Procedural Memory (`SOP.md`), Local Tool-Calling Fine-Tuning (`bf16` LoRA, `Q4_K_M` GGUF), Anti-Poisoning Writeback Gates, Embodied AI & Real-Physics Simulation (`MuJoCo 3.3+`, `Gemini Robotics-ER`), DAG Orchestration, MCP (`stdio` & HTTP RPC), `PreToolUse` Guardrails, Execution Sandboxing
+- **Languages & Runtimes**: `TypeScript`, `Python` (`MuJoCo`, zero-dep stdlib), `Swift` / `SwiftUI` (`AppKit`, `Apple MLX`, `Apple Neural Speech`, `ScreenCaptureKit`, `CoreMediaIO`), `React`, `Node.js`, `Hono`, `SQLite`, `Ollama`, `Chrome MV3`
+- **Infra & Distribution**: `Cloudflare Pages / D1`, `Ed25519` offline signing, macOS Code Signing & Notarization, `GitHub Actions`, `Homebrew Tap`, `PyPI`, `Hugging Face`, `Official MCP Registry`
 - **Contact**: [`zikedece@proton.me`](mailto:zikedece@proton.me) · [hooosberg.com](https://hooosberg.com/) · [X (@hooosberg)](https://x.com/hooosberg)

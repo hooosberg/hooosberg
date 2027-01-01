@@ -13,7 +13,8 @@ Indie developer and author. Trained in architecture; now writing books and build
 **Book**
 - **[AI & Philosophy: Sixteen Classical Razors for Thinking and Building with Machines](https://github.com/hooosberg/ai-and-philosophy)**  
   16 essays pairing real multi-agent engineering failures with classical philosophy, illustrated with 48 public-domain museum plates.  
-  [Amazon (EN / JA Kindle & Color Paperback)](https://www.amazon.com/s?k=%22AI+%26+Philosophy%22+Hooosberg) · [Sample Chapter](https://github.com/hooosberg/ai-and-philosophy/blob/main/manuscript/en/ch01.md) · [Chinese Open-Source Edition (EPUB / PDF)](https://github.com/hooosberg/ai-and-philosophy/releases/tag/v1.0.0)
+  Amazon.com (EN): [Kindle](https://www.amazon.com/dp/B0HYKKMLDF) · [Paperback](https://www.amazon.com/dp/B0HYKVBL2X) | Amazon.co.jp (JA): [Kindle](https://www.amazon.co.jp/dp/B0HYKP4QG6) · [Paperback](https://www.amazon.co.jp/dp/B0HYKR4R7G)  
+  [Sample Chapter](https://github.com/hooosberg/ai-and-philosophy/blob/main/manuscript/en/ch01.md) · [Chinese Open-Source Edition (EPUB / PDF)](https://github.com/hooosberg/ai-and-philosophy/releases/tag/v1.0.0)
 
 <br clear="right" />
 
